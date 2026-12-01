@@ -1,351 +1,82 @@
 # 📱 Programação para Dispositivos Móveis
 
-Bem-vindo(a) ao repositório da disciplina! 👋
+Disciplina do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio — IFMA Campus Itapecuru-Mirim**.
 
-Aqui ficam os **materiais, exemplos e atividades** utilizados durante as aulas de Programação para Dispositivos Móveis.
+**Professor:** Prof. Dr. Thales Levi Azevedo Valente  
+**Período:** 2026.2  
+**Portal:** https://thalesvalente.github.io/teaching-mobile/
 
-As atividades são organizadas dentro da pasta `lessons/`:
+## Aulas publicadas
 
-```text
-lessons/
-├── 2/
-├── 3/
-├── 4/
-└── extra/
-```
+| Aula | Tema | Material |
+|---|---|---|
+| 04 | TypeScript e componentes React Native | [PDF](lessons/2/typeScript-components-react-native.pdf) |
+| 05 | Interface móvel e acessibilidade | [PDF](lessons/3/slides-Interface%20e%20acessibilidade.pdf) |
+| 06 | Navegação e formulários — De tela em tela: navegar, voltar e cadastrar | [Aula interativa original · 50 min](lessons/Aula_06_Mobile_Navegacao_Formularios.html) · [Atividade vinculada · 50 min](lessons/aula-06-navegacao-formularios/atividade.html) |
+| 07 | Estado, filtros e visualização de dados | [Aula interativa · 50 min](lessons/aula-07-estado-filtros/) · [Ficha e atividade · 50 min](lessons/aula-07-estado-filtros/atividade.html) |
 
-À medida que avançarmos na disciplina, **novas pastas e atividades serão adicionadas pelo professor**.
+### Práticas da Aula 05
+- [Mapa de Memórias Quilombolas](lessons/3/aula05-memorias/)
+- [Permanência e Evasão Escolar](lessons/3/aula05-eda/)
 
-> 🎯 **O objetivo deste guia:** ensinar você a receber automaticamente as novas atividades no seu projeto **sem precisar baixar tudo novamente, copiar pastas manualmente ou perder o que já fez**.
+### Aula 06 · aula + oficina
+A apresentação reúne navegação, formulários e desafios com nota de 0 a 10 (100 XP). Em telas pequenas, a leitura vertical permite ampliar o conteúdo sem encolher o slide inteiro. A ficha possui duas trilhas, dicas, 20 verificações automáticas de 0,5 ponto, nota corrente e [missões de implementação](lessons/aula-06-navegacao-formularios/PRATICA.md).
 
----
+Questões não respondidas permanecem pendentes e valem zero no denominador fixo de 10. PDF, impressão e cópia para continuar preservam as escolhas e a pontuação corrente. Identificação incompleta não impede uma exportação parcial.
 
-# 🧭 Como vai funcionar?
+### Aula 07 · aula + ficha de atividade
+[Estado, filtros e visualização de dados](lessons/aula-07-estado-filtros/README.md): aula com desafios pontuados, prévias de filtros/estados/gráficos, ficha com 20 verificações formativas e [projeto Expo executável com missões e avaliador](lessons/aula-07-estado-filtros/projeto/README.md). O projeto possui pontos de implementação para o estudante e relatório parcial de testes. A ficha distingue a nota automática do simulador da autoavaliação da prática com evidências; o avaliador do projeto executa testes das funções implementadas. Os resultados são formativos e não lançam notas no SUAP.
 
-Você terá dois repositórios configurados no Git:
+As notas da aula, do simulador e do projeto correspondem a instrumentos distintos, cada um com máximo de 10. Não são somadas automaticamente. Ver os critérios apresentados antes de iniciar cada atividade.
 
-```text
-                    📚 REPOSITÓRIO DO PROFESSOR
-                    thalesvalente/teaching-mobile
-                              │
-                              │ upstream
-                              ▼
-                       💻 SEU COMPUTADOR
-                              │
-                              │ origin
-                              ▼
-                       ☁️ SEU GITHUB
-```
-
-### 🧑‍🎓 `origin`
-É **o seu repositório** no GitHub.
-
-É nele que ficará o trabalho que você desenvolver durante a disciplina.
-
-### 👨‍🏫 `upstream`
-É o **repositório oficial da disciplina**, mantido pelo professor.
-
-Ele será usado para receber novas atividades.
-
-Repositório oficial:
+## Estrutura
 
 ```text
-https://github.com/thalesvalente/teaching-mobile.git
+.
+├── index.html
+├── docs/
+│   └── GUIA_GIT_UPSTREAM.md
+├── lessons/
+│   ├── 2/
+│   ├── 3/
+│   ├── Aula_06_Mobile_Navegacao_Formularios.html  # aula principal
+│   ├── aula-06-navegacao-formularios/
+│   │   └── atividade.html
+│   ├── aula-07-estado-filtros/
+│   │   ├── index.html
+│   │   ├── atividade.html
+│   │   ├── apoio/
+│   │   └── projeto/               # Expo, missões e avaliador
+│   ├── compartilhado/             # acessibilidade e jogo das aulas
+│   └── extra/
+└── README.md
 ```
 
----
+## Verificação das aulas 6 e 7
 
-# ⚙️ 1. Configuração inicial
-
-> 🔵 **Você precisa fazer esta etapa apenas UMA VEZ.**
-
-Abra seu projeto no **VS Code** e abra o terminal.
-
-Primeiro, veja quais repositórios já estão configurados:
+Contrato de pontuação (Node.js, sem dependências adicionais):
 
 ```bash
-git remote -v
+node tests/pontuacao-aulas.test.cjs
 ```
 
-Provavelmente aparecerá apenas o seu repositório:
+O [registro da revisão](docs/REVISAO_AULAS_06_07_20261020.md) documenta as alterações, os testes em navegadores, as exportações e os limites da validação.
 
-```text
-origin  https://github.com/SEU-USUARIO/teaching-mobile.git
-```
+## Projetos integradores
+1. **Mapa Interativo de Memórias Quilombolas**.
+2. **Permanência e Evasão Escolar**.
 
-Agora vamos cadastrar o repositório do professor como `upstream`:
+As duas trilhas usam **TypeScript + React Native + Expo** e evoluem incrementalmente ao longo das aulas.
 
+## Guia Git / upstream
+O guia completo foi movido para [docs/GUIA_GIT_UPSTREAM.md](docs/GUIA_GIT_UPSTREAM.md).
+
+Configuração inicial:
 ```bash
 git remote add upstream https://github.com/thalesvalente/teaching-mobile.git
 ```
 
-Confira novamente:
-
-```bash
-git remote -v
-```
-
-Você deverá encontrar algo parecido com:
-
-```text
-origin    https://github.com/SEU-USUARIO/teaching-mobile.git
-upstream  https://github.com/thalesvalente/teaching-mobile.git
-```
-
-## ✅ Pronto!
-
-Agora seu projeto sabe que:
-
-- 🧑‍🎓 `origin` = **seu GitHub**
-- 👨‍🏫 `upstream` = **GitHub do professor**
-
-Você **não precisa repetir essa configuração nas próximas aulas**.
-
----
-
-# 💾 2. Antes de atualizar: salve seu progresso
-
-Esta é uma regra importante:
-
-> 🛡️ **Antes de buscar uma nova atividade, confira se o trabalho que você já fez está salvo no Git.**
-
-Execute:
-
-```bash
-git status
-```
-
-Se houver arquivos modificados que você deseja guardar, faça um commit:
-
-```bash
-git add .
-git commit -m "salva progresso antes de atualizar atividades"
-```
-
-Agora seu progresso está registrado no histórico do Git. ✅
-
-> 💡 **Dica:** faça commits pequenos e frequentes. Não espere terminar toda a atividade para salvar seu progresso no Git.
-
----
-
-# 🔄 3. Como receber uma nova atividade?
-
-Imagine que você já fez a atividade da pasta `2` e o professor acabou de publicar a pasta `3`.
-
-Você **NÃO precisa**:
-
-- ❌ baixar o repositório novamente;
-- ❌ baixar ZIP;
-- ❌ copiar a pasta `3` manualmente;
-- ❌ criar outro projeto;
-- ❌ apagar seu projeto atual.
-
-No terminal do seu projeto, execute:
-
-```bash
-git fetch upstream
-git merge upstream/main
-```
-
-O Git buscará as novidades do repositório do professor e incorporará essas novidades ao seu projeto.
-
-Depois, envie a atualização para o **seu GitHub**:
-
-```bash
-git push origin main
-```
-
-Pronto! 🎉
-
----
-
-# ⚡ 4. O procedimento de cada nova aula
-
-Depois da configuração inicial, este será nosso ritual. 😄
-
-### 1️⃣ Confira seu projeto
-
-```bash
-git status
-```
-
-### 2️⃣ Se tiver trabalho ainda não salvo, salve
-
-```bash
-git add .
-git commit -m "salva progresso"
-```
-
-### 3️⃣ Busque as novidades do professor
-
-```bash
-git fetch upstream
-```
-
-### 4️⃣ Adicione as novidades ao seu projeto
-
-```bash
-git merge upstream/main
-```
-
-### 5️⃣ Atualize seu próprio GitHub
-
-```bash
-git push origin main
-```
-
----
-
-# 🚀 5. Forma rápida
-
-Quando você já estiver confortável com Git e seu trabalho estiver salvo em commits, poderá atualizar usando:
-
-```bash
-git pull upstream main
-git push origin main
-```
-
-O primeiro comando:
-
-```bash
-git pull upstream main
-```
-
-significa aproximadamente:
-
-> 📥 "Git, busque as novidades do repositório do professor e coloque no meu projeto."
-
-E:
-
-```bash
-git push origin main
-```
-
-significa:
-
-> 📤 "Git, envie meu projeto atualizado para o meu GitHub."
-
----
-
-# 🛡️ 6. Vou perder as atividades que já fiz?
-
-**Normalmente, não.**
-
-O Git não simplesmente apaga seu projeto para colocar o projeto do professor no lugar.
-
-Imagine que você já trabalhou aqui:
-
-```text
-lessons/
-└── 2/
-    └── meu-trabalho
-```
-
-Enquanto isso, o professor publica:
-
-```text
-lessons/
-├── 2/
-└── 3/
-    └── nova-atividade
-```
-
-Depois da atualização, seu projeto poderá ficar:
-
-```text
-lessons/
-├── 2/
-│   └── meu-trabalho      👈 continua aqui
-│
-└── 3/
-    └── nova-atividade    👈 chegou do professor
-```
-
-✨ **Seu trabalho continua e a nova atividade é adicionada.**
-
-Por isso usamos Git em vez de ficar copiando e substituindo pastas manualmente.
-
----
-
-# ⚠️ 7. E se aparecer um conflito?
-
-Calma. 😄
-
-Um **conflito** acontece quando você e o professor modificaram partes incompatíveis de um mesmo arquivo e o Git não consegue decidir sozinho qual versão deve permanecer.
-
-Você poderá ver uma mensagem parecida com:
-
-```text
-CONFLICT (content): Merge conflict in ...
-```
-
-## 🚨 Se isso acontecer:
-
-**Não faça isto:**
-
-- ❌ não apague o projeto;
-- ❌ não apague a pasta `.git`;
-- ❌ não clone tudo novamente;
-- ❌ não substitua arquivos aleatoriamente;
-- ❌ não use comandos encontrados na Internet sem entender o que fazem.
-
-Abra o arquivo indicado pelo Git no **VS Code** e analise o conflito.
-
-Se tiver dúvida, **peça orientação ao professor antes de apagar qualquer coisa**.
-
-Depois que o conflito for resolvido:
-
-```bash
-git add .
-git commit -m "resolve conflito de atualização"
-git push origin main
-```
-
----
-
-# 🧠 8. Por que estamos fazendo dessa forma?
-
-Porque este é um dos principais motivos para usarmos **Git**.
-
-Em projetos reais, diferentes desenvolvedores trabalham no mesmo software e precisam:
-
-- 🔄 receber alterações feitas por outras pessoas;
-- 💾 preservar o próprio trabalho;
-- 🕒 manter histórico das alterações;
-- 🤝 integrar diferentes contribuições;
-- ☁️ sincronizar código com repositórios remotos.
-
-Portanto, além de facilitar nossas atividades, este processo também faz parte do aprendizado da disciplina. 😉
-
----
-
-# ✅ 9. Regras de ouro
-
-Para evitar dor de cabeça:
-
-1. 💾 **Faça commits regularmente.**
-2. 🔍 Execute `git status` antes de atualizar.
-3. 🧑‍🎓 Trabalhe no **seu repositório (`origin`)**.
-4. 👨‍🏫 Use o repositório do professor como fonte de atualização (`upstream`).
-5. 🔄 Atualize o projeto antes de começar uma nova atividade.
-6. 🚫 Não clone novamente o projeto a cada aula.
-7. 🚫 Não fique copiando manualmente as novas pastas.
-8. 🚫 Nunca apague a pasta `.git`.
-9. ⚠️ Se houver conflito, não saia apagando arquivos.
-10. 🙋 Se estiver em dúvida, peça ajuda antes de executar comandos destrutivos.
-
----
-
-# 📝 10. Cola rápida
-
-## 🔵 Fazer apenas UMA VEZ
-
-```bash
-git remote add upstream https://github.com/thalesvalente/teaching-mobile.git
-```
-
-## 🟢 Antes de cada nova atividade
-
+Rotina:
 ```bash
 git status
 git fetch upstream
@@ -353,44 +84,19 @@ git merge upstream/main
 git push origin main
 ```
 
-## 🟡 Se houver alterações ainda não salvas
+## GitHub Pages
+O portal está preparado para publicação estática pela raiz da branch `main`.
 
-Antes da atualização:
-
-```bash
-git add .
-git commit -m "salva progresso"
-```
-
-Depois:
-
-```bash
-git fetch upstream
-git merge upstream/main
-git push origin main
-```
-
-## ⚡ Quando já estiver acostumado
-
-```bash
-git pull upstream main
-git push origin main
-```
+Endereço esperado:
+https://thalesvalente.github.io/teaching-mobile/
 
 ---
+IFMA · Campus Itapecuru-Mirim · Programação para Dispositivos Móveis · 2026.2
 
-# 🎓 Onde estão as atividades?
+## Prévia Expo Web dos projetos Memórias e EDA
 
-Procure sempre dentro de:
+O portal oferece **Abrir aplicativo** (versão Expo Web), **Missões** (HTML da Aula 05) e **Código-fonte** (pasta Expo no GitHub). A Aula 07 também possui [guia de projeto navegável](lessons/aula-07-estado-filtros/projeto/guia.html).
 
-```text
-lessons/
-```
+A publicação dos aplicativos depende do workflow [Publicar projetos Expo Web](.github/workflows/publish-mobile-projects.yml), que exporta as duas versões com `experiments.baseUrl`, monta o site em `_site/`, verifica links e assets e só então publica. Em pull requests, o workflow executa os testes e anexa uma prévia, sem publicar. As rotas previstas são `/teaching-mobile/apps/memorias/` e `/teaching-mobile/apps/eda/`.
 
-Cada pasta corresponde a um conjunto de materiais ou atividades disponibilizados durante a disciplina.
-
----
-
-> 💡 **Lembrete final:** Git não serve apenas para entregar trabalho. Ele registra a evolução do seu código. Faça commits durante o desenvolvimento e use esse histórico a seu favor.
-
-Bom código! 🚀📱
+**Ação de configuração necessária:** em **Settings → Pages → Build and deployment**, definir **Source = GitHub Actions**. Se o Pages permanecer em “Deploy from a branch”, o novo workflow não substitui automaticamente o mecanismo de publicação. A publicação só deve ser considerada concluída após build, deploy e verificação dos endereços reais.
